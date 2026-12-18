@@ -22,9 +22,9 @@ Promptable transforms scientific computing from a technical barrier into an intu
 
 ## Contact
 
-- **Website**: [promptable.ai](https://promptable.ai)
-- **Email**: contact@promptable.ai
-- **Community**: [workflowlibrary.org](https://workflowlibrary.org)
+- **Website**: [promptable.bio](https://promptable.bio)
+- **Email**: hello@promptable.bio
+- **Community**: [openwl.org](https://openwl.org)
 
 ---
 
